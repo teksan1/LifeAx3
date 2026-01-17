@@ -1,4 +1,4 @@
-# LifeAx: Aura Sentinel Build (LifeAx2)
+# LifeAx3
 
 LifeAx is a specialized behavioral intelligence and temporal architecture platform. The **Aura Sentinel** build is designed for high-velocity user profiling and resilient AI-driven lifecycle optimization.
 
